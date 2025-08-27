@@ -1,8 +1,7 @@
 import { api } from "~/trpc/server";
 
 export default async function Listings() {
-  // const hello = await api.post.hello({ text: "from tRPC" });
-    var listings = await api.listings.list();
+    const listings = await api.listings.list();
 
     return (
         <div className="flex flex-col items-center gap-2">
